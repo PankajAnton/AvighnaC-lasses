@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avighna Classes — Excellence in Commerce & Professional Courses | Kalyan</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0a1628;
+    --navy-mid: #142240;
+    --navy-light: #1e3461;
+    --gold: #c9a84c;
+    --gold-light: #e8c97a;
+    --gold-pale: #f7f0dc;
+    --white: #ffffff;
+    --off-white: #f8f6f1;
+    --text-muted: rgba(255,255,255,0.55);
+    --text-body: #3a3a4a;
+    --accent: #4e8ef7;
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body { font-family: 'Outfit', sans-serif; background: var(--off-white); color: var(--text-body); overflow-x: hidden; }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 60px; height: 72px;
+    background: rgba(10,22,40,0.92); backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+  }
+  .nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .nav-logo-icon { width: 40px; height: 40px; background: linear-gradient(135deg, var(--gold), var(--gold-light)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+  .nav-logo-text { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: var(--white); letter-spacing: 0.01em; }
+  .nav-logo-text span { color: var(--gold); }
+  .nav-links { display: flex; align-items: center; gap: 36px; }
+  .nav-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta { background: var(--gold); color: var(--navy); font-size: 13px; font-weight: 700; padding: 10px 24px; border-radius: 8px; text-decoration: none; letter-spacing: 0.06em; text-transform: uppercase; transition: all 0.2s; }
+  .nav-cta:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr;
+    background: var(--navy); position: relative; overflow: hidden; padding-top: 72px;
+  }
+  .hero::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 70% 50%, rgba(201,168,76,0.08) 0%, transparent 60%),
+                radial-gradient(ellipse at 10% 80%, rgba(78,142,247,0.06) 0%, transparent 50%);
+  }
+  /* Diagonal divider */
+  .hero::after {
+    content: ''; position: absolute; right: 48%; top: 0; bottom: 0; width: 3px;
+    background: linear-gradient(to bottom, transparent, var(--gold), transparent);
+    opacity: 0.4;
+  }
+  /* Grid dots background */
+  .hero-bg-dots {
+    position: absolute; inset: 0; pointer-events: none;
+    background-image: radial-gradient(circle, rgba(201,168,76,0.12) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .hero-left {
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 80px 60px 80px 80px; position: relative; z-index: 2;
+  }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.3);
+    color: var(--gold); font-size: 11px; font-weight: 600; letter-spacing: 0.14em;
+    text-transform: uppercase; padding: 8px 18px; border-radius: 100px;
+    margin-bottom: 28px; width: fit-content;
+    animation: fadeUp 0.8s ease both;
+  }
+  .hero-eyebrow::before { content: '★'; font-size: 10px; }
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5vw, 72px);
+    font-weight: 700; color: var(--white); line-height: 1.08;
+    margin-bottom: 8px; animation: fadeUp 0.8s 0.1s ease both;
+  }
+  .hero-title em { font-style: italic; color: var(--gold); display: block; }
+  .hero-subtitle {
+    font-size: 17px; color: var(--text-muted); line-height: 1.75;
+    margin-bottom: 44px; max-width: 460px; font-weight: 300;
+    animation: fadeUp 0.8s 0.2s ease both;
+  }
+  .hero-subtitle strong { color: rgba(255,255,255,0.85); font-weight: 500; }
+  .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; animation: fadeUp 0.8s 0.3s ease both; }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--gold); color: var(--navy); font-weight: 700;
+    font-size: 14px; padding: 16px 32px; border-radius: 10px;
+    text-decoration: none; letter-spacing: 0.04em; transition: all 0.25s;
+    box-shadow: 0 8px 32px rgba(201,168,76,0.35);
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 16px 40px rgba(201,168,76,0.4); }
+  .btn-secondary {
+    display: inline-flex; align-items: center; gap: 10px;
+    border: 1.5px solid rgba(255,255,255,0.25); color: var(--white);
+    font-weight: 500; font-size: 14px; padding: 16px 28px; border-radius: 10px;
+    text-decoration: none; transition: all 0.25s;
+  }
+  .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+  .hero-stats {
+    display: flex; gap: 40px; margin-top: 56px; padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    animation: fadeUp 0.8s 0.4s ease both;
+  }
+  .stat-item { display: flex; flex-direction: column; gap: 4px; }
+  .stat-num { font-family: 'Playfair Display', serif; font-size: 36px; font-weight: 700; color: var(--gold); line-height: 1; }
+  .stat-label { font-size: 12px; color: var(--text-muted); letter-spacing: 0.06em; text-transform: uppercase; }
+
+  /* Hero Right — course cards */
+  .hero-right {
+    display: flex; align-items: center; justify-content: center;
+    padding: 80px 60px; position: relative; z-index: 2;
+    animation: fadeIn 1s 0.5s ease both;
+  }
+  .course-showcase {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 440px; width: 100%;
+  }
+  .course-card {
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px; padding: 24px 20px;
+    transition: all 0.3s; cursor: default;
+    position: relative; overflow: hidden;
+  }
+  .course-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    transform: scaleX(0); transform-origin: left; transition: transform 0.3s;
+  }
+  .course-card:hover { background: rgba(201,168,76,0.08); border-color: rgba(201,168,76,0.3); transform: translateY(-4px); }
+  .course-card:hover::before { transform: scaleX(1); }
+  .course-card.featured { background: rgba(201,168,76,0.1); border-color: rgba(201,168,76,0.35); grid-column: span 2; }
+  .course-icon { font-size: 28px; margin-bottom: 12px; }
+  .course-name { font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: var(--white); margin-bottom: 6px; }
+  .course-desc { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+  .course-badge { display: inline-block; margin-top: 10px; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); background: rgba(201,168,76,0.15); padding: 3px 10px; border-radius: 100px; }
+
+  /* ── STATS BAND ── */
+  .stats-band {
+    background: var(--gold); padding: 32px 80px;
+    display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 24px;
+  }
+  .band-stat { text-align: center; }
+  .band-stat-num { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 700; color: var(--navy); line-height: 1; }
+  .band-stat-label { font-size: 13px; color: var(--navy-mid); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-top: 4px; }
+
+  /* ── SECTION SHARED ── */
+  .section { padding: 100px 80px; }
+  .section-dark { background: var(--navy); }
+  .section-light { background: var(--off-white); }
+  .section-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 16px;
+  }
+  .section-eyebrow::before { content: '—'; }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(34px, 4vw, 54px); font-weight: 700; line-height: 1.1;
+    margin-bottom: 20px;
+  }
+  .section-title.dark { color: var(--white); }
+  .section-title.light { color: var(--navy); }
+  .section-title em { font-style: italic; color: var(--gold); }
+  .section-sub { font-size: 16px; color: var(--text-muted); line-height: 1.75; max-width: 540px; font-weight: 300; }
+  .section-sub.light-text { color: #6a6a7a; }
+
+  /* ── COURSES SECTION ── */
+  .courses-header { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: end; margin-bottom: 64px; }
+  .courses-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .course-big-card {
+    background: #fff; border-radius: 20px; padding: 36px;
+    border: 1px solid rgba(10,22,40,0.08);
+    box-shadow: 0 4px 24px rgba(10,22,40,0.06);
+    transition: all 0.3s; position: relative; overflow: hidden;
+  }
+  .course-big-card::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--navy), var(--navy-light));
+    transform: scaleX(0); transform-origin: left; transition: transform 0.35s;
+  }
+  .course-big-card:hover { transform: translateY(-6px); box-shadow: 0 20px 60px rgba(10,22,40,0.14); }
+  .course-big-card:hover::after { transform: scaleX(1); }
+  .course-big-icon {
+    width: 60px; height: 60px; background: var(--gold-pale); border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px; margin-bottom: 20px;
+  }
+  .course-big-name { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+  .course-big-full { font-size: 12px; font-weight: 600; color: var(--gold); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 16px; }
+  .course-big-desc { font-size: 14px; color: #6a6a7a; line-height: 1.7; margin-bottom: 20px; }
+  .course-levels { display: flex; gap: 8px; flex-wrap: wrap; }
+  .level-tag { font-size: 11px; background: var(--gold-pale); color: var(--navy); padding: 4px 12px; border-radius: 100px; font-weight: 500; }
+  .enroll-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 20px; font-size: 13px; font-weight: 600; color: var(--navy); text-decoration: none; transition: gap 0.2s, color 0.2s; }
+  .enroll-link:hover { gap: 10px; color: var(--gold); }
+
+  /* ── WHY US ── */
+  .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .why-visual {
+    background: linear-gradient(135deg, var(--navy-mid), var(--navy-light));
+    border-radius: 24px; padding: 48px; position: relative; overflow: hidden;
+  }
+  .why-visual::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 80% 20%, rgba(201,168,76,0.12) 0%, transparent 60%);
+  }
+  .why-big-num { font-family: 'Playfair Display', serif; font-size: 120px; font-weight: 700; color: rgba(201,168,76,0.15); line-height: 1; margin-bottom: -20px; }
+  .why-highlight { font-family: 'Playfair Display', serif; font-size: 28px; color: var(--white); margin-bottom: 12px; font-weight: 600; }
+  .why-highlight em { color: var(--gold); font-style: italic; }
+  .why-text { font-size: 15px; color: var(--text-muted); line-height: 1.8; }
+  .why-list { display: flex; flex-direction: column; gap: 20px; margin-top: 48px; }
+  .why-item { display: flex; gap: 20px; align-items: flex-start; }
+  .why-icon { width: 48px; height: 48px; background: var(--gold-pale); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+  .why-item-title { font-size: 16px; font-weight: 600; color: var(--navy); margin-bottom: 4px; }
+  .why-item-text { font-size: 14px; color: #6a6a7a; line-height: 1.6; }
+
+  /* ── ACHIEVEMENTS TICKER ── */
+  .ticker-wrap { background: var(--navy-mid); padding: 20px 0; overflow: hidden; border-top: 1px solid rgba(201,168,76,0.15); border-bottom: 1px solid rgba(201,168,76,0.15); }
+  .ticker-track { display: flex; gap: 60px; width: max-content; animation: ticker 25s linear infinite; white-space: nowrap; }
+  .ticker-item { display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.6); }
+  .ticker-item strong { color: var(--gold); }
+  .ticker-sep { color: var(--gold); font-size: 8px; }
+  @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+  /* ── FACULTY ── */
+  .faculty-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 60px; }
+  .faculty-card {
+    background: var(--navy-mid); border-radius: 20px; overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.06); transition: transform 0.3s, border-color 0.3s;
+  }
+  .faculty-card:hover { transform: translateY(-4px); border-color: rgba(201,168,76,0.3); }
+  .faculty-header { padding: 32px 28px 20px; display: flex; gap: 20px; align-items: flex-start; }
+  .faculty-avatar {
+    width: 64px; height: 64px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px; flex-shrink: 0; font-weight: 700; color: var(--navy);
+    font-family: 'Playfair Display', serif;
+  }
+  .faculty-name { font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 600; color: var(--white); margin-bottom: 4px; }
+  .faculty-role { font-size: 12px; color: var(--gold); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 8px; }
+  .faculty-exp { font-size: 13px; color: var(--text-muted); }
+  .faculty-footer { padding: 16px 28px 24px; border-top: 1px solid rgba(255,255,255,0.06); }
+  .faculty-subjects { display: flex; flex-wrap: wrap; gap: 8px; }
+  .subject-tag { font-size: 11px; background: rgba(201,168,76,0.12); border: 1px solid rgba(201,168,76,0.2); color: var(--gold); padding: 4px 12px; border-radius: 100px; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 60px; }
+  .testimonial-card {
+    background: #fff; border-radius: 20px; padding: 32px;
+    border: 1px solid rgba(10,22,40,0.07); box-shadow: 0 4px 20px rgba(10,22,40,0.05);
+    position: relative;
+  }
+  .testimonial-card::before {
+    content: '\201C'; position: absolute; top: 16px; right: 24px;
+    font-family: 'Playfair Display', serif; font-size: 64px; color: var(--gold-pale);
+    line-height: 1;
+  }
+  .test-stars { color: var(--gold); font-size: 16px; letter-spacing: 2px; margin-bottom: 16px; }
+  .test-text { font-size: 14px; color: #5a5a6a; line-height: 1.75; margin-bottom: 24px; font-style: italic; }
+  .test-person { display: flex; align-items: center; gap: 14px; }
+  .test-avatar { width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700; color: var(--white); font-family: 'Playfair Display', serif; flex-shrink: 0; }
+  .test-name { font-size: 14px; font-weight: 600; color: var(--navy); }
+  .test-course { font-size: 12px; color: #8a8a9a; }
+
+  /* ── APP SECTION ── */
+  .app-section { background: var(--navy); padding: 100px 80px; }
+  .app-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+  .app-features { display: flex; flex-direction: column; gap: 24px; margin-top: 40px; }
+  .app-feature { display: flex; align-items: flex-start; gap: 18px; }
+  .app-feature-icon { width: 44px; height: 44px; background: rgba(201,168,76,0.12); border: 1px solid rgba(201,168,76,0.25); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+  .app-feature-title { font-size: 15px; font-weight: 600; color: var(--white); margin-bottom: 4px; }
+  .app-feature-text { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+  .app-mockup {
+    background: linear-gradient(145deg, var(--navy-mid), var(--navy-light));
+    border-radius: 28px; padding: 48px 36px;
+    border: 1px solid rgba(201,168,76,0.2);
+    box-shadow: 0 32px 80px rgba(0,0,0,0.4);
+    text-align: center;
+  }
+  .app-phone { font-size: 80px; margin-bottom: 20px; }
+  .app-dl-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
+  .app-btn {
+    display: flex; align-items: center; gap: 12px;
+    background: #000; border: 1.5px solid rgba(255,255,255,0.2);
+    color: var(--white); padding: 10px 20px; border-radius: 14px;
+    text-decoration: none; transition: all 0.2s;
+    min-width: 140px; flex: 1 1 auto;
+  }
+  .app-btn:hover { border-color: rgba(255,255,255,0.5); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.4); }
+  .app-store-label { font-size: 10px; color: rgba(255,255,255,0.7); display: block; font-weight: 400; letter-spacing: 0.02em; }
+  .app-store-name { font-size: 17px; font-weight: 600; letter-spacing: -0.01em; }
+
+  /* ── CTA ── */
+  .cta-section {
+    padding: 100px 80px; text-align: center;
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    position: relative; overflow: hidden;
+  }
+  .cta-section::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 50% 50%, rgba(201,168,76,0.1) 0%, transparent 70%);
+  }
+  .cta-section::after {
+    content: 'AVIGHNA'; position: absolute; bottom: -30px; left: 50%; transform: translateX(-50%);
+    font-family: 'Playfair Display', serif; font-size: 200px; font-weight: 700;
+    color: rgba(255,255,255,0.02); white-space: nowrap; pointer-events: none;
+  }
+  .cta-content { position: relative; z-index: 2; max-width: 640px; margin: 0 auto; }
+  .cta-title { font-family: 'Playfair Display', serif; font-size: clamp(36px, 5vw, 60px); font-weight: 700; color: var(--white); margin-bottom: 20px; line-height: 1.1; }
+  .cta-title em { color: var(--gold); font-style: italic; }
+  .cta-sub { font-size: 16px; color: var(--text-muted); margin-bottom: 48px; line-height: 1.7; font-weight: 300; }
+  .cta-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+  /* ── CONTACT ── */
+  .contact-section { background: var(--off-white); padding: 100px 80px; }
+  .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+  .contact-form-wrap { background: #fff; border-radius: 24px; padding: 48px; box-shadow: 0 8px 40px rgba(10,22,40,0.08); }
+  .form-title { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+  .form-sub { font-size: 14px; color: #8a8a9a; margin-bottom: 32px; }
+  .form-group { margin-bottom: 20px; }
+  .form-label { display: block; font-size: 12px; font-weight: 600; color: var(--navy); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 8px; }
+  .form-input, .form-select, .form-textarea {
+    width: 100%; padding: 14px 18px; border: 1.5px solid rgba(10,22,40,0.12);
+    border-radius: 10px; font-family: 'Outfit', sans-serif; font-size: 14px; color: var(--navy);
+    background: var(--off-white); transition: border-color 0.2s, box-shadow 0.2s; outline: none;
+  }
+  .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,168,76,0.15); }
+  .form-textarea { resize: vertical; min-height: 100px; }
+  .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form-submit { width: 100%; background: var(--navy); color: var(--white); border: none; padding: 16px; border-radius: 10px; font-family: 'Outfit', sans-serif; font-size: 15px; font-weight: 600; cursor: pointer; transition: all 0.2s; margin-top: 8px; }
+  .form-submit:hover { background: var(--navy-light); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(10,22,40,0.25); }
+  .contact-info { padding-top: 16px; }
+  .contact-info-title { font-family: 'Playfair Display', serif; font-size: 36px; font-weight: 700; color: var(--navy); margin-bottom: 12px; line-height: 1.15; }
+  .contact-info-title em { color: var(--gold); font-style: italic; }
+  .contact-info-sub { font-size: 15px; color: #6a6a7a; line-height: 1.7; margin-bottom: 40px; }
+  .contact-items { display: flex; flex-direction: column; gap: 20px; }
+  .contact-item-new { display: flex; align-items: flex-start; gap: 18px; }
+  .contact-icon-new { width: 48px; height: 48px; background: var(--gold-pale); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+  .contact-item-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #8a8a9a; margin-bottom: 4px; }
+  .contact-item-value { font-size: 15px; font-weight: 500; color: var(--navy); }
+  .contact-item-value a { color: var(--navy); text-decoration: none; transition: color 0.2s; }
+  .contact-item-value a:hover { color: var(--gold); }
+
+  /* ── FOOTER ── */
+  footer { background: var(--navy); padding: 60px 80px 36px; }
+  .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 60px; margin-bottom: 48px; }
+  .footer-brand-text { font-size: 14px; color: var(--text-muted); line-height: 1.8; margin-top: 16px; max-width: 280px; }
+  .footer-col-title { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
+  .footer-links { display: flex; flex-direction: column; gap: 12px; }
+  .footer-links a { font-size: 14px; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  .footer-copy { font-size: 13px; color: var(--text-muted); }
+  .footer-copy span { color: var(--gold); }
+  .social-links { display: flex; gap: 12px; }
+  .social-link { width: 36px; height: 36px; background: rgba(255,255,255,0.06); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px; text-decoration: none; transition: background 0.2s; }
+  .social-link:hover { background: rgba(201,168,76,0.2); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1024px) {
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero::after { display: none; }
+    .hero-left { padding: 60px 40px; }
+    .hero-right { padding: 40px; }
+    .courses-header, .why-grid, .app-inner, .contact-inner { grid-template-columns: 1fr; }
+    .courses-grid, .faculty-grid, .testimonials-grid { grid-template-columns: 1fr 1fr; }
+    .footer-top { grid-template-columns: 1fr 1fr; gap: 40px; }
+    nav { padding: 0 24px; }
+    .nav-links { display: none; }
+    .section { padding: 70px 40px; }
+    .stats-band { padding: 32px 40px; }
+    .cta-section, .app-section, .contact-section { padding: 70px 40px; }
+    footer { padding: 50px 40px 28px; }
+  }
+  @media (max-width: 640px) {
+    .courses-grid, .faculty-grid, .testimonials-grid, .course-showcase { grid-template-columns: 1fr; }
+    .hero-stats { flex-wrap: wrap; gap: 24px; }
+    .form-row-2 { grid-template-columns: 1fr; }
+    .footer-top { grid-template-columns: 1fr; }
+    .section { padding: 60px 20px; }
+    .cta-section, .app-section, .contact-section, .contact-form-wrap { padding: 60px 20px; }
+    footer { padding: 40px 20px 24px; }
+    .stats-band { padding: 28px 20px; }
+    .hero-left { padding: 40px 20px; }
+    .hero-right { padding: 20px; }
+    .app-dl-btns { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: flex-start; }
+    .course-card.featured { grid-column: span 1; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon">🎓</div>
+    <div class="nav-logo-text">Avighna <span>Classes</span></div>
+  </a>
+  <div class="nav-links">
+    <a href="#courses">Courses</a>
+    <a href="#why">Why Avighna</a>
+    <a href="#faculty">Faculty</a>
+    <a href="#app">App</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="#contact" class="nav-cta">Enroll Now</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-dots"></div>
+  <div class="hero-left">
+    <div class="hero-eyebrow">Est. 2007 · Kalyan's Premier Commerce Institute</div>
+    <h1 class="hero-title">
+      Shape Your<br>
+      <em>Financial Future</em>
+    </h1>
+    <p class="hero-subtitle">
+      Avighna Classes is Kalyan's most trusted institute for
+      <strong>CA, CMA, CS, B.Com & Actuarial Science</strong> coaching —
+      with a 17+ year legacy of producing top rankers and rank-holders.
+    </p>
+    <div class="hero-actions">
+      <a href="#courses" class="btn-primary">Explore Courses →</a>
+      <a href="#contact" class="btn-secondary">📞 Talk to Us</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">17+</div>
+        <div class="stat-label">Years of Excellence</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">5000+</div>
+        <div class="stat-label">Students Coached</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">AIR</div>
+        <div class="stat-label">National Rank Holders</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="course-showcase">
+      <div class="course-card featured">
+        <div class="course-icon">📊</div>
+        <div class="course-name">CA — Chartered Accountancy</div>
+        <div class="course-desc">Foundation · Inter · Final — India's most prestigious finance qualification</div>
+        <span class="course-badge">AIR 31 · AIR 34 Holders</span>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">📈</div>
+        <div class="course-name">CMA</div>
+        <div class="course-desc">Cost & Management Accounting — 3 levels covered</div>
+        <span class="course-badge">ICMAI</span>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">⚖️</div>
+        <div class="course-name">CS</div>
+        <div class="course-desc">Company Secretary — Foundation to Professional</div>
+        <span class="course-badge">ICSI</span>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">🎓</div>
+        <div class="course-name">B.Com</div>
+        <div class="course-desc">FY · SY · TY — Complete Graduation Support</div>
+        <span class="course-badge">Mumbai University</span>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">💹</div>
+        <div class="course-name">CFA (US)</div>
+        <div class="course-desc">Chartered Financial Analyst — Global finance credential</div>
+        <span class="course-badge">CFA Institute</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<div class="stats-band">
+  <div class="band-stat"><div class="band-stat-num">17+</div><div class="band-stat-label">Years Legacy</div></div>
+  <div class="band-stat"><div class="band-stat-num">5000+</div><div class="band-stat-label">Students Coached</div></div>
+  <div class="band-stat"><div class="band-stat-num">AIR 31</div><div class="band-stat-label">CA Final Rank</div></div>
+  <div class="band-stat"><div class="band-stat-num">8+</div><div class="band-stat-label">Courses Offered</div></div>
+  <div class="band-stat"><div class="band-stat-num">100%</div><div class="band-stat-label">Syllabus Coverage</div></div>
+</div>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <div class="ticker-item"><strong>CA Final AIR 31</strong> — Avighna Alumni <span class="ticker-sep">●</span></div>
+    <div class="ticker-item"><strong>CA Inter AIR 34</strong> — Avighna Alumni <span class="ticker-sep">●</span></div>
+    <div class="ticker-item"><strong>Established March 15, 2007</strong> — Kalyan's Pioneer <span class="ticker-sep">●</span></div>
+    <div class="ticker-item"><strong>Separate lectures</strong> for CA / CS / CMA <span class="ticker-sep">●</span></div>
+    <div class="ticker-item"><strong>Live Interactive Classes</strong> + Online Access <span class="ticker-sep">●</span></div>
+    <div class="ticker-item"><strong>Weekly Tests & Prelims</strong> for exam readiness <span class="ticker-sep">●</span></div>
+    <div class="ticker-item"><strong>Avighna App</strong> — access lectures anytime <span class="ticker-sep">●</span></div>
+    <!-- duplicate for loop -->
+    <div class="ticker-item"><strong>CA Final AIR 31</strong> — Avighna Alumni <span class="ticker-sep">●</span></div>
+    <div class="ticker-item"><strong>CA Inter AIR 34</strong> — Avighna Alumni <span class="ticker-sep">●</span></div>
+    <div class="ticker-item"><strong>Established March 15, 2007</strong> — Kalyan's Pioneer <span class="ticker-sep">●</span></div>
+    <div class="ticker-item"><strong>Separate lectures</strong> for CA / CS / CMA <span class="ticker-sep">●</span></div>
+    <div class="ticker-item"><strong>Live Interactive Classes</strong> + Online Access <span class="ticker-sep">●</span></div>
+    <div class="ticker-item"><strong>Weekly Tests & Prelims</strong> for exam readiness <span class="ticker-sep">●</span></div>
+    <div class="ticker-item"><strong>Avighna App</strong> — access lectures anytime <span class="ticker-sep">●</span></div>
+  </div>
+</div>
+
+<!-- COURSES -->
+<section class="section section-light" id="courses">
+  <div class="courses-header">
+    <div>
+      <div class="section-eyebrow">Our Programmes</div>
+      <h2 class="section-title light">Every Path to a<br><em>Commerce Career</em></h2>
+    </div>
+    <p class="section-sub light-text">From your first B.Com lecture to cracking CA Finals — Avighna has dedicated faculty, structured batches, and proven methodology for every course.</p>
+  </div>
+  <div class="courses-grid">
+    <div class="course-big-card">
+      <div class="course-big-icon">📊</div>
+      <div class="course-big-name">CA</div>
+      <div class="course-big-full">Chartered Accountancy</div>
+      <div class="course-big-desc">India's gold-standard finance qualification. Avighna coaches students through all three levels with conceptual depth, weekly tests, and full syllabus coverage — producing national rank holders.</div>
+      <div class="course-levels">
+        <span class="level-tag">CA Foundation</span>
+        <span class="level-tag">CA Intermediate</span>
+        <span class="level-tag">CA Final</span>
+      </div>
+      <a href="#contact" class="enroll-link">Enroll Now →</a>
+    </div>
+    <div class="course-big-card">
+      <div class="course-big-icon">📈</div>
+      <div class="course-big-name">CMA</div>
+      <div class="course-big-full">Cost & Management Accountancy</div>
+      <div class="course-big-desc">Conducted by ICMAI, this course covers cost accounting, financial management, GST audits, tax management and more. Avighna offers classroom, online and weekend batches.</div>
+      <div class="course-levels">
+        <span class="level-tag">CMA Foundation</span>
+        <span class="level-tag">CMA Intermediate</span>
+        <span class="level-tag">CMA Final</span>
+      </div>
+      <a href="#contact" class="enroll-link">Enroll Now →</a>
+    </div>
+    <div class="course-big-card">
+      <div class="course-big-icon">⚖️</div>
+      <div class="course-big-name">CS</div>
+      <div class="course-big-full">Company Secretary</div>
+      <div class="course-big-desc">Expert CS coaching combining mock tests, case studies, and practical court-oriented sessions by faculty who practice before the Bombay High Court — career-ready from day one.</div>
+      <div class="course-levels">
+        <span class="level-tag">CS Foundation</span>
+        <span class="level-tag">CS Executive</span>
+        <span class="level-tag">CS Professional</span>
+      </div>
+      <a href="#contact" class="enroll-link">Enroll Now →</a>
+    </div>
+    <div class="course-big-card">
+      <div class="course-big-icon">🎓</div>
+      <div class="course-big-name">B.Com</div>
+      <div class="course-big-full">Bachelor of Commerce</div>
+      <div class="course-big-desc">Complete graduation support across all three years, covering every subject (except Environmental Studies). Avighna's B.Com coaching is a launchpad to CA, CS, CMA and beyond.</div>
+      <div class="course-levels">
+        <span class="level-tag">FY B.Com</span>
+        <span class="level-tag">SY B.Com</span>
+        <span class="level-tag">TY B.Com</span>
+      </div>
+      <a href="#contact" class="enroll-link">Enroll Now →</a>
+    </div>
+    <div class="course-big-card">
+      <div class="course-big-icon">💹</div>
+      <div class="course-big-name">CFA (US)</div>
+      <div class="course-big-full">Chartered Financial Analyst</div>
+      <div class="course-big-desc">Global gold standard for investment management — recognized in 167+ countries. The CFA programme covers equity investments, derivatives, financial reporting, and portfolio management.</div>
+      <div class="course-levels">
+        <span class="level-tag">CFA Level I</span>
+        <span class="level-tag">CFA Level II</span>
+        <span class="level-tag">CFA Level III</span>
+      </div>
+      <a href="#contact" class="enroll-link">Enroll Now →</a>
+    </div>
+    <div class="course-big-card">
+      <div class="course-big-icon">🔢</div>
+      <div class="course-big-name">Actuarial</div>
+      <div class="course-big-full">Actuarial Science</div>
+      <div class="course-big-desc">One of the most sought-after quantitative finance careers. Avighna offers specialized actuarial coaching, combining mathematics, statistics, and financial theory for global placements.</div>
+      <div class="course-levels">
+        <span class="level-tag">Foundation Subjects</span>
+        <span class="level-tag">Advanced Subjects</span>
+      </div>
+      <a href="#contact" class="enroll-link">Enroll Now →</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section section-dark" id="why">
+  <div class="why-grid">
+    <div class="why-visual">
+      <div class="why-big-num">17</div>
+      <div class="why-highlight">Years of <em>Transforming</em><br>Commerce Students</div>
+      <p class="why-text">Since March 15, 2007, Avighna has been the benchmark for commerce coaching in Kalyan — focused entirely on the student's future, not their past marks.</p>
+    </div>
+    <div>
+      <div class="section-eyebrow" style="color:var(--gold)">Why Choose Avighna</div>
+      <h2 class="section-title dark">The Avighna<br><em>Difference</em></h2>
+      <p class="section-sub" style="margin-bottom:0">What sets our students apart isn't just the syllabus — it's how we prepare them.</p>
+      <div class="why-list">
+        <div class="why-item">
+          <div class="why-icon">🎯</div>
+          <div>
+            <div class="why-item-title">Separate Lectures for CA / CS / CMA</div>
+            <div class="why-item-text">Even when topics overlap, each course gets its own dedicated session — because the approach and methodology for each exam is fundamentally different.</div>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">📝</div>
+          <div>
+            <div class="why-item-title">Weekly Tests + Full Prelims</div>
+            <div class="why-item-text">Regular assessments ensure students are always exam-ready. Prelims simulate the real exam experience so there are no surprises on result day.</div>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">📱</div>
+          <div>
+            <div class="why-item-title">Avighna Mobile App</div>
+            <div class="why-item-text">Exclusive student app for accessing course materials, recorded revision lectures, and progress tracking — learning never stops.</div>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🏆</div>
+          <div>
+            <div class="why-item-title">National Rank Holders</div>
+            <div class="why-item-text">CA Final AIR 31 and CA Inter AIR 34 — our students don't just pass, they top. We focus on future potential, not past performance.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FACULTY -->
+<section class="section section-dark" id="faculty" style="padding-top:0">
+  <div class="section-eyebrow" style="color:var(--gold)">Our Experts</div>
+  <h2 class="section-title dark">Learn from the<br><em>Best in the Field</em></h2>
+  <p class="section-sub">Practitioners, rank-holders and career educators — every faculty member brings real-world expertise into the classroom.</p>
+  <div class="faculty-grid">
+    <div class="faculty-card">
+      <div class="faculty-header">
+        <div class="faculty-avatar">A</div>
+        <div>
+          <div class="faculty-name">The Founder</div>
+          <div class="faculty-role">Managing Director & Senior Faculty</div>
+          <div class="faculty-exp">19+ years of teaching experience</div>
+        </div>
+      </div>
+      <div class="faculty-footer">
+        <div class="faculty-subjects">
+          <span class="subject-tag">Accounting</span>
+          <span class="subject-tag">Mathematics</span>
+          <span class="subject-tag">Institution Management</span>
+        </div>
+      </div>
+    </div>
+    <div class="faculty-card">
+      <div class="faculty-header">
+        <div class="faculty-avatar">A</div>
+        <div>
+          <div class="faculty-name">Prof. Aman Shukla</div>
+          <div class="faculty-role">Law Educator</div>
+          <div class="faculty-exp">4+ years · Bombay High Court Practitioner</div>
+        </div>
+      </div>
+      <div class="faculty-footer">
+        <div class="faculty-subjects">
+          <span class="subject-tag">Business Law</span>
+          <span class="subject-tag">CA</span>
+          <span class="subject-tag">CS</span>
+          <span class="subject-tag">CMA</span>
+        </div>
+      </div>
+    </div>
+    <div class="faculty-card">
+      <div class="faculty-header">
+        <div class="faculty-avatar">CS</div>
+        <div>
+          <div class="faculty-name">CS Faculty</div>
+          <div class="faculty-role">Company Secretary & Law Expert</div>
+          <div class="faculty-exp">LLB · 7+ years corporate CS experience</div>
+        </div>
+      </div>
+      <div class="faculty-footer">
+        <div class="faculty-subjects">
+          <span class="subject-tag">Company Law</span>
+          <span class="subject-tag">Compliance</span>
+          <span class="subject-tag">Secretarial Audits</span>
+        </div>
+      </div>
+    </div>
+    <div class="faculty-card">
+      <div class="faculty-header">
+        <div class="faculty-avatar">CA</div>
+        <div>
+          <div class="faculty-name">CA Faculty</div>
+          <div class="faculty-role">Chartered Accountant · AIR 31 (CA Final)</div>
+          <div class="faculty-exp">CA Final AIR 31 · CA Inter AIR 34 · IFRS (ACCA)</div>
+        </div>
+      </div>
+      <div class="faculty-footer">
+        <div class="faculty-subjects">
+          <span class="subject-tag">CA Final</span>
+          <span class="subject-tag">Accounts & Law</span>
+          <span class="subject-tag">IFRS</span>
+        </div>
+      </div>
+    </div>
+    <div class="faculty-card">
+      <div class="faculty-header">
+        <div class="faculty-avatar">M</div>
+        <div>
+          <div class="faculty-name">Mathematics Faculty</div>
+          <div class="faculty-role">Mathematics & Statistics Professor</div>
+          <div class="faculty-exp">12+ years teaching experience</div>
+        </div>
+      </div>
+      <div class="faculty-footer">
+        <div class="faculty-subjects">
+          <span class="subject-tag">Mathematics</span>
+          <span class="subject-tag">Statistics</span>
+          <span class="subject-tag">LR</span>
+        </div>
+      </div>
+    </div>
+    <div class="faculty-card">
+      <div class="faculty-header">
+        <div class="faculty-avatar">L</div>
+        <div>
+          <div class="faculty-name">Language Faculty</div>
+          <div class="faculty-role">Marathi & Hindi Educator</div>
+          <div class="faculty-exp">Beloved by students for clarity & warmth</div>
+        </div>
+      </div>
+      <div class="faculty-footer">
+        <div class="faculty-subjects">
+          <span class="subject-tag">Marathi</span>
+          <span class="subject-tag">Hindi</span>
+          <span class="subject-tag">Communication</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section section-light" id="results">
+  <div class="section-eyebrow">Student Stories</div>
+  <h2 class="section-title light">What Our<br><em>Students Say</em></h2>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"Avighna gave me the confidence and conceptual clarity I needed to crack CA Inter. The weekly tests were exactly like the real exam — no surprises."</p>
+      <div class="test-person">
+        <div class="test-avatar" style="background:#1e3461">R</div>
+        <div><div class="test-name">Rahul M.</div><div class="test-course">CA Intermediate, Kalyan</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"The separate lectures for CS and CA — even for overlapping topics — made all the difference. Avighna truly understands how each exam is different."</p>
+      <div class="test-person">
+        <div class="test-avatar" style="background:#c9a84c;color:#0a1628">P</div>
+        <div><div class="test-name">Priya S.</div><div class="test-course">CS Executive, Kalyan West</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"I was worried about TY B.Com but Avighna's faculty covered every subject in depth. Their support system for students is unmatched in Kalyan."</p>
+      <div class="test-person">
+        <div class="test-avatar" style="background:#142240">S</div>
+        <div><div class="test-name">Sneha K.</div><div class="test-course">TY B.Com, Kalyan</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"The CMA coaching at Avighna is exceptional. Prelims gave me real exam conditions and I cleared the Intermediate in my first attempt."</p>
+      <div class="test-person">
+        <div class="test-avatar" style="background:#4e8ef7">A</div>
+        <div><div class="test-name">Amit D.</div><div class="test-course">CMA Intermediate, Kalyan</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"The Avighna app is a game-changer. I could revise lectures anytime, anywhere. Combined with the classroom sessions, it's a complete package."</p>
+      <div class="test-person">
+        <div class="test-avatar" style="background:#1e3461">N</div>
+        <div><div class="test-name">Neha P.</div><div class="test-course">CA Foundation, Kalyan</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"Avighna doesn't look at your past marks — they invest in your future. The faculty's passion and experience shows in every lecture."</p>
+      <div class="test-person">
+        <div class="test-avatar" style="background:#c9a84c;color:#0a1628">V</div>
+        <div><div class="test-name">Vivek R.</div><div class="test-course">CA Final, Kalyan</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APP SECTION -->
+<section class="app-section" id="app">
+  <div class="app-inner">
+    <div>
+      <div class="section-eyebrow" style="color:var(--gold)">Avighna App</div>
+      <h2 class="section-title dark">Your Classroom,<br><em>In Your Pocket</em></h2>
+      <p class="section-sub">Avighna has developed an exclusive app so students never miss a lecture — access course materials, revision videos, and progress tracking anytime.</p>
+      <div class="app-features">
+        <div class="app-feature">
+          <div class="app-feature-icon">📚</div>
+          <div>
+            <div class="app-feature-title">Complete Course Materials</div>
+            <div class="app-feature-text">All notes, PDFs and study resources at your fingertips, organized by course and subject.</div>
+          </div>
+        </div>
+        <div class="app-feature">
+          <div class="app-feature-icon">🎬</div>
+          <div>
+            <div class="app-feature-title">Recorded Revision Lectures</div>
+            <div class="app-feature-text">Missed a class? Watch recorded lectures whenever you want. Ideal for last-minute revision before exams.</div>
+          </div>
+        </div>
+        <div class="app-feature">
+          <div class="app-feature-icon">📊</div>
+          <div>
+            <div class="app-feature-title">Test Results & Progress</div>
+            <div class="app-feature-text">Track your weekly test scores and monitor your progress — stay ahead of the curve always.</div>
+          </div>
+        </div>
+      </div>
+      <div class="app-dl-btns" style="margin-top:36px;justify-content:flex-start">
+        <a href="#" class="app-btn">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          <div><span class="app-store-label">Download on the</span><span class="app-store-name">App Store</span></div>
+        </a>
+        <a href="#" class="app-btn">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3.18 23.76c.3.16.64.18.96.07l11.53-6.67-2.45-2.45-10.04 9.05z" fill="#EA4335"/><path d="M21.54 10.27c-.34-.56-.84-.97-1.46-1.18L5.41.52C5.1.35 4.76.3 4.43.38L14.67 10.6l6.87-.33z" fill="#FBBC04"/><path d="M3.18.24C2.62.55 2.25 1.15 2.25 1.87v20.26c0 .72.37 1.32.93 1.63l10.1-10.1L3.18.24z" fill="#4285F4"/><path d="M14.67 12l2.45 2.45 3.0-1.73c.6-.35.93-.9.93-1.48v-.01c0-.58-.33-1.13-.93-1.48l-2.54-1.47-2.91 3.72z" fill="#34A853"/></svg>
+          <div><span class="app-store-label">Get it on</span><span class="app-store-name">Google Play</span></div>
+        </a>
+      </div>
+    </div>
+    <div class="app-mockup">
+      <div class="app-phone">📱</div>
+      <div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--white);margin-bottom:8px">Avighna Student App</div>
+      <div style="font-size:14px;color:var(--text-muted);line-height:1.6;margin-bottom:28px">Access your course content, revision lectures, test results and more — available on iOS and Android.</div>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <div style="text-align:center">
+          <div style="font-size:28px">📖</div>
+          <div style="font-size:12px;color:var(--gold);margin-top:6px;font-weight:600">Notes</div>
+        </div>
+        <div style="text-align:center">
+          <div style="font-size:28px">🎥</div>
+          <div style="font-size:12px;color:var(--gold);margin-top:6px;font-weight:600">Videos</div>
+        </div>
+        <div style="text-align:center">
+          <div style="font-size:28px">📝</div>
+          <div style="font-size:12px;color:var(--gold);margin-top:6px;font-weight:600">Tests</div>
+        </div>
+        <div style="text-align:center">
+          <div style="font-size:28px">📊</div>
+          <div style="font-size:12px;color:var(--gold);margin-top:6px;font-weight:600">Progress</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-content">
+    <h2 class="cta-title">Ready to Write Your<br><em>Success Story?</em></h2>
+    <p class="cta-sub">Join thousands of students who chose Avighna — Kalyan's most trusted commerce institute since 2007. Your future in CA, CMA, CS or B.Com starts here.</p>
+    <div class="cta-actions">
+      <a href="#contact" class="btn-primary">Enroll Now →</a>
+      <a href="tel:+91" class="btn-secondary">📞 Call for Admission</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="contact-info">
+      <h2 class="contact-info-title">Get in Touch<br>with <em>Avighna</em></h2>
+      <p class="contact-info-sub">Our team is ready to guide you on the right course path. Walk in, call us, or fill the form — we'll get back to you within 24 hours.</p>
+      <div class="contact-items">
+        <div class="contact-item-new">
+          <div class="contact-icon-new">📍</div>
+          <div>
+            <div class="contact-item-label">Address</div>
+            <div class="contact-item-value">Kalyan West, Maharashtra — India's Commerce Capital</div>
+          </div>
+        </div>
+        <div class="contact-item-new">
+          <div class="contact-icon-new">📧</div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-value"><a href="mailto:info@avighnaclasses.com">info@avighnaclasses.com</a></div>
+          </div>
+        </div>
+        <div class="contact-item-new">
+          <div class="contact-icon-new">⏰</div>
+          <div>
+            <div class="contact-item-label">Office Hours</div>
+            <div class="contact-item-value">Monday – Saturday, 9:00 AM – 7:00 PM</div>
+          </div>
+        </div>
+        <div class="contact-item-new">
+          <div class="contact-icon-new">🎓</div>
+          <div>
+            <div class="contact-item-label">Established</div>
+            <div class="contact-item-value">15th March 2007 · 17+ Years of Excellence</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form-wrap">
+      <div class="form-title">Start Your Journey</div>
+      <div class="form-sub">Fill in your details and our counsellor will reach out within 24 hours.</div>
+      <div class="form-group">
+        <label class="form-label">Full Name</label>
+        <input type="text" class="form-input" placeholder="Your full name">
+      </div>
+      <div class="form-row-2">
+        <div class="form-group">
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-input" placeholder="+91 XXXXX XXXXX">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" placeholder="your@email.com">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Course Interested In</label>
+        <select class="form-select">
+          <option value="">Select a course...</option>
+          <option>CA — Chartered Accountancy</option>
+          <option>CMA — Cost & Management Accountancy</option>
+          <option>CS — Company Secretary</option>
+          <option>B.Com (FY / SY / TY)</option>
+          <option>CFA (US)</option>
+          <option>Actuarial Science</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message (Optional)</label>
+        <textarea class="form-textarea" placeholder="Tell us about your current education level or any questions..."></textarea>
+      </div>
+      <button class="form-submit" onclick="this.textContent='✅ Submitted! We\'ll contact you soon.';this.style.background='#1e3461'">Submit Enquiry →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <a href="#" class="nav-logo" style="text-decoration:none">
+        <div class="nav-logo-icon">🎓</div>
+        <div class="nav-logo-text">Avighna <span>Classes</span></div>
+      </a>
+      <p class="footer-brand-text">Kalyan's premier commerce coaching institute — shaping CA, CMA, CS and B.Com careers since March 15, 2007. We invest in your future, not your past.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Courses</div>
+      <div class="footer-links">
+        <a href="#courses">CA — Chartered Accountancy</a>
+        <a href="#courses">CMA</a>
+        <a href="#courses">CS — Company Secretary</a>
+        <a href="#courses">B.Com</a>
+        <a href="#courses">CFA (US)</a>
+        <a href="#courses">Actuarial Science</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Institute</div>
+      <div class="footer-links">
+        <a href="#why">Why Avighna</a>
+        <a href="#faculty">Our Faculty</a>
+        <a href="#results">Student Results</a>
+        <a href="#app">Avighna App</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Connect</div>
+      <div class="footer-links">
+        <a href="mailto:info@avighnaclasses.com">info@avighnaclasses.com</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 <span>Avighna Classes</span> · Kalyan, Maharashtra · All rights reserved</div>
+    <div class="social-links">
+      <a href="#" class="social-link">in</a>
+      <a href="#" class="social-link">ig</a>
+      <a href="#" class="social-link">fb</a>
+      <a href="#" class="social-link">▶</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
